@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "projects": {
+    "Sample": {
+      "engine": "github",
+      "compiler": "pdflatex",
+      "main": "main.tex"
+    }
+  },
+  "tags": {}
+}
