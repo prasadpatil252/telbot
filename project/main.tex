@@ -1,4 +1,254 @@
-\documentclass{article}
+\documentclass[twoside,british,a4paper,twocolumn]{article}
+%%% Au Naturel
+%%% A LaTeX article template. See https://github.com/episanty/AuNaturel for more.
+%%% (c) Emilio Pisanty (2018), available under the MIT license.
+
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb,upref}
+\usepackage{tgheros} %% Main sans-serif font
+\usepackage{tgtermes} %% Main serif font
+\usepackage{anyfontsize}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{subfig}
+\usepackage{siunitx}
+
+\usepackage{balance}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+%% slightly prettier date
+\usepackage{isodate}
+\cleanlookdateon
+
+%% Fancy first letter
+\usepackage{lettrine}
+\renewcommand{\LettrineFont}{
+  \fontfamily{iwonal}\fontsize{42}{42}\selectfont %% Iwona Light
+  \color[rgb]{0,0.25,0.8}
+  }
+
+\usepackage{lipsum}
+
+%%%% math font
+\usepackage{newtxmath}
+
+\usepackage{geometry}
+\geometry{reset,ignoreall,
+  textheight=253mm,
+  textwidth=175mm,
+  bottom=21mm,
+  inner=17.5mm,
+  footskip=8mm,
+  headsep=5mm,
+  headheight=10pt
+  }
+
+\usepackage{fancyhdr}
+\renewcommand{\headrule}{}
+\renewcommand{\footrule}{}
+\pagestyle{fancy}
+\fancyhead{}\fancyfoot{}
+\fancyhead[LE]{ \footnotesize\sffamily\upshape \shortauthor}
+\fancyhead[RO]{ \footnotesize\sffamily\upshape \shorttitle}
+\fancyfoot[LE,RO]{\sffamily\bfseries\upshape \thepage}
+\fancypagestyle{firstpagestyle}
+\fancyhead{}\fancyfoot{}
+\fancyfoot[LE,RO]{\sffamily\bfseries\upshape \thepage}
+
+\usepackage{titlesec}
+\titleformat{\section}[block]{\bfseries\upshape\sffamily\boldmath}{}{0.em}{}
+\titlespacing*{\section}{0pt}{0.8em plus 0ex minus 0ex}{0em plus 0.ex}
+
+\usepackage{titling}
+\setlength{\droptitle}{-12mm}
+\pretitle{\noindent\begin{minipage}{\textwidth} \raggedright\huge\bfseries\upshape\sffamily\boldmath
+\color[rgb]{0,0,0.8}
+}
+\posttitle{\end{minipage} \vskip 0.6em}
+\preauthor{\noindent \begin{minipage}{\textwidth} \large\mdseries\sffamily}
+\postauthor{
+  \end{minipage}
+  \vskip 0.4em
+  {
+   \sffamily
+   \color{black!80}
+   \noindent \small
+   \address
+   \par
+   \authoremail
+   }
+   \par \vskip 0.4em
+  }
+\predate{ \noindent \hspace{-0.4em} \sffamily\small}
+\postdate{\vskip 0.0em}
+
+% Figure captions
+\usepackage{caption}
+\DeclareCaptionFont{cfs}{\fontsize{8.5}{10.25}\selectfont}
+\DeclareCaptionLabelSeparator{vline}{\;|\;}
+\captionsetup{
+ labelsep=vline,
+ font={sf,cfs},
+ labelfont={cfs,bf},
+ belowskip=-12pt
+ }
+\newcommand{\figurecaption}[2]{\caption[#1]{\textbf{#1.} #2}}
+
+\usepackage{tcolorbox}
+\definecolor{abstractboxcolor}{cmyk}{0.1,0,0,0}
+\newtcolorbox{abstractbox}{
+  arc=0pt,
+  boxrule=0pt,
+  colback=abstractboxcolor,
+  boxsep=0.5em,
+  left=0pt, right=0pt, bottom=0pt, top=0pt,
+  width=\columnwidth
+}
+%%% To avoid some bad box warnings, as per tex.se/q/62296/
+\makeatletter
+ \def\@textbottom{\vskip \z@ \@plus 1pt}
+ \let\@texttop\relax
+\makeatother
+
+\renewenvironment{abstract}{
+   \noindent
+   \begin{minipage}{\textwidth}
+   \upshape\sffamily \bfseries
+   \fontsize{9}{11.5}\selectfont
+  }{
+   \end{minipage}
+   \vskip 2.0em
+  }
+
+%%% Bibliography
+\usepackage[numbers,sort&compress]{natbib}
+\makeatletter \def\NAT@def@citea{\def\@citea{\NAT@separator\,}} \makeatother
+\setlength{\bibsep}{0pt plus 0.3ex}
+
+\usepackage{etoolbox}
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+
+\newcommand{\citer}[1]{Ref.~\citealp{#1}}
+\newcommand{\citers}[1]{Refs.~\citealp{#1}}
+\newcommand{\reffig}[1]{Fig.~\ref{#1}}
+
+\usepackage[%
+  bookmarks=true,
+  colorlinks,
+  linkcolor=blue,
+  urlcolor=blue,
+  citecolor=blue,
+  plainpages=false,
+  pdfpagelabels,
+  final,
+  breaklinks=true
+]{hyperref}
+\hypersetup{
+pdftitle={A journal-style article},
+pdfauthor={A. Researcher},
+pdfkeywords={latex, article, class}
+}
+
+\title{A Two-Column Journal-Style Article}
+\newcommand\shorttitle{Journal Article Starter}
+
+\author{A. Researcher\textsuperscript{1$\,*$}}
+\newcommand\shortauthor{A. Researcher}
+
+\newcommand\address{\textsuperscript{1}Department of Example Studies, State University, Anytown, ST}
+\newcommand\authoremail{$^*$author@example.edu}
+
+\date{ \today }
+
+\usepackage{physics}
+\renewcommand{\d}{\ensuremath{\textrm{d}}}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\vbe}{\vb{E}}
+\newcommand{\vbr}{\vb{r}}
+\newcommand{\tve}{\tilde{\vb{E}}}
+\newcommand{\ue}[1]{\hat{\vb{e}}_{#1}}
+
+\usepackage{textcomp}
+
 \begin{document}
-Hello, paper.
+
+\twocolumn[
+\begin{@twocolumnfalse}
+
+\maketitle
+\thispagestyle{firstpagestyle}
+
+\begin{abstract}
+This starter typesets a compact, two-column article with a sans-serif title
+block and a drop-cap opening paragraph, in the style of a general-science
+journal. Replace this abstract, and everything below it, with your own text.
+\end{abstract}
+
+\vspace{-2mm}
+
+\end{@twocolumnfalse}
+]
+
+\section{Introduction}
+\lettrine[lines=3, lhang=0.15]{T}{\:} his
+is a paragraph with some text at the start of the article. This is just a
+sample but it has some mathematics like $x=y^2 +A_\mathrm{eff}$ and something
+else like $\hat{V}_\mathsf{L} = \sum_j \mathbf{r}_j^k$. Replace this paragraph
+and the rest of the body text with your own content.
+
+This is another paragraph with more text just to show paragraph breaks.
+
+\section{Results}
+Here is a paragraph with a couple of citations: one to an article
+\cite{example-article}, and one to a book \cite{example-book}.
+
+\lipsum[4]
+
+Here's an equation with a label, \eqref{first-equation}. So, we have
+\begin{equation}
+V(\mathbf{x}_A,\mathbf{x}_B)=d^2\frac{r^2-2\lambda^2}{(r^2+\lambda^2)^{5/2}},
+\label{first-equation}
+\end{equation}
+with $d$, $\lambda$ and $r$ as defined in the text.
+
+\begin{figure}[b]
+\centering
+  \fbox{
+    \begin{minipage}[c][0.07\textheight][c]{0.4\textwidth}
+      \centering{figure placeholder}
+    \end{minipage}
+  }
+\label{fig-placeholder}
+\figurecaption{%
+Brief figure description%
+}{%
+Longer figure description.
+}
+\end{figure}
+
+\lipsum[1-2]
+
+\section{Discussion}
+\lipsum[1-3]
+
+\section{Conclusions}
+\lipsum[1-2]
+
+\section*{Acknowledgements}
+Thank funding sources and colleagues here.
+
+%% To balance the columns on the last page.
+\balance
+
+\bibliographystyle{arthur}
+\bibliography{references}{}
+%% To get the bibliography: pdflatex -> bibtex -> pdflatex -> pdflatex.
+
+\hfill % hacky fix for a bad-box warning caused by the balance package.
+
 \end{document}
