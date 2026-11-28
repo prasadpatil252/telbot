@@ -2,8 +2,8 @@
   "version": 1,
   "projects": {
     "Sample": {
-      "engine": "wasm",
-      "compiler": "xelatex",
+      "engine": "github",
+      "compiler": "pdflatex",
       "main": "main.tex"
     }
   },
