@@ -2,7 +2,7 @@
   "version": 1,
   "projects": {
     "Sample": {
-      "engine": "github",
+      "engine": "wasm",
       "compiler": "pdflatex",
       "main": "main.tex"
     }
