@@ -1,0 +1,27 @@
+{
+  "build": "mx13oh1q-3ty9",
+  "branch": "Sample",
+  "commit": "1e4a4d00c5fc63f6778b298ef323e2491139e82a",
+  "main": "main.tex",
+  "compiler": "pdflatex",
+  "image": "\ntexlive/texlive:latest@sha256:b20c42c2a5b1be892c26e6d3b896e9aa20350528ddd0d4444d23e5925ea1545d from the Actions cache",
+  "source": "cache",
+  "cache": "hit",
+  "tree": "own",
+  "whole": false,
+  "clean": false,
+  "carried": 9,
+  "stateRetry": false,
+  "state": 9,
+  "xref": [],
+  "texlive": "TeX Live 2026",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+  "latexmk": 0,
+  "pdf": true,
+  "ms": {
+    "checkout": 7422,
+    "pull": 3053,
+    "compile": 955,
+    "job": 11708
+  }
+}
