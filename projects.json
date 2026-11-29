@@ -15,7 +15,7 @@
     "uis_thesis_Template": {
       "title": "uis_thesis_Template",
       "engine": "github",
-      "compiler": "pdflatex",
+      "compiler": "xelatex",
       "main": "thesis.tex"
     }
   },
