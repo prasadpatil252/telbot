@@ -1,0 +1,100 @@
+%!TEX TS-program = xelatex
+
+\documentclass[11pt,oneside, a4paper]{book}
+\usepackage[english]{babel}
+\usepackage{uis-thesis}
+\usepackage{lipsum}           % remove this line when you removed all \lipsum commands
+\newgeometry{margin=40mm}     % defines the geometry for the document
+\setstretch{1.2}              % defines the default line spacing for the document
+
+% UiS recommends Georgia for the body text, but you are free to use another
+% font for the body text; if you want to use another font just remove this line.
+\setmainfont{Georgia}
+
+% Packages commonly needed in a thesis; remove those you do not need.
+% See appendices/instructions.tex for short examples of how to use them.
+\usepackage{hyperref} % clickable links for citations, references and urls
+\usepackage[capitalize,nameinlink]{cleveref} % use \cref{...} for cross-references; load after hyperref
+\usepackage{booktabs}   % nicer tables
+\usepackage{multirow}   % table cells spanning multiple rows
+\usepackage{xspace}     % for macros that end a word
+\usepackage{algorithm}  % floating algorithms
+\usepackage[noend]{algpseudocode}
+\usepackage{listings}   % source code listings
+\crefname{lstlisting}{listing}{listings}
+\Crefname{lstlisting}{Listing}{Listings}
+\hypersetup{breaklinks=true,
+  pdfauthor={Hein Meling}, % change to your name
+  pdftitle={Thesis Title}, % change to your title
+  colorlinks=true,
+  citecolor=black,
+  urlcolor=black,
+  linkcolor=black,
+  pdfborder={0 0 0}}
+
+% Instructions and guidelines are included by default. Uncomment the line
+% below to hide all of them, e.g., in the version for reviewers or the final version.
+% \hideinstructions
+
+%-----------------------------------------------------------------
+\title{New Directions in Machine-verifiable\\ Progress Credentials and Fully Automated and Transparent Admissions Process}
+\authors{Hein Meling}
+\department{ide}
+\photo{photos/ide}
+\photocredit{Hein Meling}
+\reporttype{bachelor}
+\specialization{cs}
+% Uncomment only if your thesis has been granted restricted access
+% \restricted
+
+%-----------------------------------------------------------------
+\begin{document}
+\uiscover{4}                  % pick color scheme 1-9
+\frontmatter
+\input{frontmatter/disclosure}
+\input{frontmatter/quote}
+\input{frontmatter/abstract}
+\input{frontmatter/ack}
+
+\tableofcontents
+
+% \input{frontmatter/abbrev}
+% \input{frontmatter/symbols}
+
+%-----------------------------------------------------------------
+\mainmatter	  % Begin normal, numeric (1,2,3...) page numbering
+
+% Include the chapters of the thesis, as separate files
+% Just uncomment the lines as you write the chapters
+
+\input{chapters/intro}
+\input{chapters/related}
+\input{chapters/approach}
+\input{chapters/eval}
+\input{chapters/discussion}
+\input{chapters/conclusions}
+
+%-----------------------------------------------------------------
+% Now begin the Appendices, including them as separate files
+
+% \listoffigures
+% \listoftables
+
+\appendix
+\input{appendices/instructions}
+\input{appendices/checklist}
+
+%-----------------------------------------------------------------
+% \backmatter
+
+% \label{Bibliography}
+% \lhead{\emph{Bibliography}}  % Change the left side page header to "Bibliography"
+% \bibliographystyle{unsrturl}  % Numeric style, e.g., [24] (default); cite with \cite{key}
+% Alternatively, use the author-year style, e.g., [Community(2025)], by replacing the line
+% above with the one below. If you also load natbib (\usepackage{natbib}), use
+% \citet{key} for textual and \citep{key} for parenthetical citations.
+% \bibliographystyle{apalike2}
+% \bibliography{Bibliography}  % The references (bibliography) information are stored in the file named "Bibliography.bib"
+
+\uisbackcover
+\end{document}
