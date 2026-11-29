@@ -5,6 +5,9 @@
       "engine": "github",
       "compiler": "pdflatex",
       "main": "main.tex"
+    },
+    "AAAI_Press_LaTeX_Template": {
+      "title": "AAAI_Press_LaTeX_Template"
     }
   },
   "tags": {}
