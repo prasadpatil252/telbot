@@ -1,0 +1,27 @@
+{
+  "build": "mx22h9fi-kqok",
+  "branch": "uis_thesis_Template",
+  "commit": "04740c3c6dc775bc7182c9ca2cb4c6aa0ebc3793",
+  "main": "thesis.tex",
+  "compiler": "xelatex",
+  "image": "\ntexlive/texlive:latest@sha256:b20c42c2a5b1be892c26e6d3b896e9aa20350528ddd0d4444d23e5925ea1545d from the Actions cache",
+  "source": "cache",
+  "cache": "hit",
+  "tree": "own",
+  "whole": false,
+  "clean": false,
+  "carried": 11,
+  "stateRetry": false,
+  "state": 11,
+  "xref": [],
+  "texlive": "TeX Live 2026",
+  "engine": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
+  "latexmk": 12,
+  "pdf": true,
+  "ms": {
+    "checkout": 7253,
+    "pull": 28125,
+    "compile": 965,
+    "job": 37677
+  }
+}

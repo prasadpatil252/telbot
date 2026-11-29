@@ -1,0 +1,31 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{Disclosure}{i}{chapter*.1}%
+\contentsline {chapter}{Abstract}{iii}{chapter*.2}%
+\contentsline {chapter}{Acknowledgements}{iv}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Background and Motivation}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Objectives}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Approach and Contributions}{1}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Outline}{1}{section.1.4}%
+\contentsline {chapter}{\numberline {2}Related Work}{2}{chapter.2}%
+\contentsline {chapter}{\numberline {3}Approach}{3}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{3}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Existing Approaches/Baselines}{3}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Analysis}{3}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Proposed Solution}{3}{section.3.4}%
+\contentsline {chapter}{\numberline {4}Experimental Evaluation}{4}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Experimental Setup and Data Set}{4}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Experimental Results}{4}{section.4.2}%
+\contentsline {chapter}{\numberline {5}Discussion}{5}{chapter.5}%
+\contentsline {chapter}{\numberline {6}Conclusions}{6}{chapter.6}%
+\contentsline {chapter}{\numberline {A}Instructions to Compile and Run System}{7}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Section Heading the Appendix}{7}{appendix.A.1}%
+\contentsline {section}{\numberline {A.2}Template Resources}{7}{appendix.A.2}%
+\contentsline {section}{\numberline {A.3}Examples of Commonly Used Packages}{7}{appendix.A.3}%
+\contentsline {paragraph}{cleveref.}{7}{section*.5}%
+\contentsline {paragraph}{booktabs and multirow.}{7}{section*.6}%
+\contentsline {paragraph}{algorithm and algpseudocode.}{7}{section*.7}%
+\contentsline {paragraph}{listings.}{7}{section*.8}%
+\contentsline {paragraph}{xspace.}{7}{section*.9}%
+\contentsline {paragraph}{Other useful packages.}{7}{section*.10}%
+\contentsline {chapter}{\numberline {B}Checklist Before Submission}{9}{appendix.B}%
