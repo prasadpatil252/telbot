@@ -11,6 +11,9 @@
       "engine": "github",
       "compiler": "pdflatex",
       "main": "formatting-instructions-latex.tex"
+    },
+    "uis_thesis_Template": {
+      "title": "uis_thesis_Template"
     }
   },
   "tags": {}
