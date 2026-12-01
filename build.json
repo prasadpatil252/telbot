@@ -1,0 +1,27 @@
+{
+  "build": "mx4vudpt-w73b",
+  "branch": "AAAI_Press_LaTeX_Template",
+  "commit": "886aa64815a1cb629b63a677af64abf8bb4db5d3",
+  "main": "formatting-instructions-latex.tex",
+  "compiler": "pdflatex",
+  "image": "\ntexlive/texlive:latest@sha256:b20c42c2a5b1be892c26e6d3b896e9aa20350528ddd0d4444d23e5925ea1545d from the Actions cache",
+  "source": "cache",
+  "cache": "hit",
+  "tree": "own",
+  "whole": false,
+  "clean": false,
+  "carried": 6,
+  "stateRetry": false,
+  "state": 6,
+  "xref": [],
+  "texlive": "TeX Live 2026",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+  "latexmk": 0,
+  "pdf": true,
+  "ms": {
+    "checkout": 3774,
+    "pull": 3348,
+    "compile": 1003,
+    "job": 8376
+  }
+}

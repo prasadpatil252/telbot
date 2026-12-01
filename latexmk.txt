@@ -1,0 +1,6 @@
+Rc files read (in order):
+  NONE
+Latexmk: This is Latexmk, John Collins, 8 November 2026. Version 4.89.
+Latexmk: Nothing to do for 'formatting-instructions-latex.tex'.
+Latexmk: All targets (formatting-instructions-latex.pdf) are up-to-date
+

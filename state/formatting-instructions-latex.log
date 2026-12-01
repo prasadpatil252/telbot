@@ -1,0 +1,246 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.22)  29 NOV 2026 14:44
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**formatting-instructions-latex.tex
+(./formatting-instructions-latex.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2026-06-04 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+) (./aaai.sty
+Conference Style for AAAI for LaTeX 2e -- version of 1 December 2013
+\titlebox=\skip51
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/times.sty
+Package: times 2020/03/25 PSNFSS-v9.3 (SPQR) 
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/helvet.sty
+Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/courier.sty
+Package: courier 2020/03/25 PSNFSS-v9.3 (WaS) 
+)
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 1
+4.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ot1ptm.fd
+File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count284
+)
+(./formatting-instructions-latex.aux)
+\openout1 = `formatting-instructions-latex.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 24.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 24.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 2
+4.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+)
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 31.
+ [1{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/
+local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}
+
+
+
+]
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 93.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 93.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 93.
+LaTeX Font Info:    Trying to load font information for OMS+ptm on input line 1
+06.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/omsptm.fd
+File: omsptm.fd 
+)
+LaTeX Font Info:    Font shape `OMS/ptm/m/n' in size <9> not available
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 106.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <9> on input line 115.
+
+Underfull \hbox (badness 10000) in paragraph at lines 106--145
+\OMS/cmsy/m/n/9 n\OT1/ptm/m/n/9 setlength\OMS/cmsy/m/n/9 fn\OT1/ptm/m/n/9 pdfpa
+gewidth\OMS/cmsy/m/n/9 gf\OT1/ptm/m/n/9 8.5in\OMS/cmsy/m/n/9 g
+ []
+
+[2]
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <10.95> on input line 147.
+
+Underfull \hbox (badness 10000) in paragraph at lines 162--169
+
+ []
+
+
+Underfull \hbox (badness 1281) in paragraph at lines 171--172
+\OT1/ptm/m/n/10 The fol-low-ing pack-ages are in-com-pat-i-ble with aaai.sty
+ []
+
+LaTeX Font Info:    Font shape `OMS/ptm/m/n' in size <10> not available
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 186.
+
+Underfull \hbox (badness 3333) in paragraph at lines 206--210
+[]\OT1/ptm/m/n/10 This com-mand is usu-ally suf-fi-cient to change the
+ []
+
+
+Underfull \hbox (badness 3965) in paragraph at lines 206--210
+\OT1/ptm/m/n/10 for-mat. Some-times, how-ever, it may not work. Use
+ []
+
+
+Underfull \hbox (badness 1087) in paragraph at lines 218--220
+\OMS/cmsy/m/n/10 n\OT1/ptm/m/n/10 abovedisplayskip, \OMS/cmsy/m/n/10 n\OT1/ptm/
+m/n/10 belowdisplayskip, and \OMS/cmsy/m/n/10 n\OT1/ptm/m/n/10 arraycolsep.
+ []
+
+[3]
+Underfull \hbox (badness 2035) in paragraph at lines 221--222
+\OT1/ptm/m/n/10 in-clude \OMS/cmsy/m/n/10 n\OT1/ptm/m/n/10 columnsep, \OMS/cmsy
+/m/n/10 n\OT1/ptm/m/n/10 topmargin, \OMS/cmsy/m/n/10 n\OT1/ptm/m/n/10 topskip, 
+\OMS/cmsy/m/n/10 n\OT1/ptm/m/n/10 textheight,
+ []
+
+
+Underfull \hbox (badness 1264) in paragraph at lines 241--243
+ \OT1/ptm/b/n/10 Ob-tain-ing Type 1 Com-puter Mod-ern for L[]T[]X. \OT1/ptm/m/n
+/10 If
+ []
+
+
+Underfull \hbox (badness 1281) in paragraph at lines 241--243
+\OT1/ptm/m/n/10 pa-per (you can-not use it for the text) you may need
+ []
+
+[4]
+Underfull \hbox (badness 1092) in paragraph at lines 294--297
+\OT1/ptm/m/n/10 If the ti-tle and au-thor in-for-ma-tion does not fit in the
+ []
+
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 2
+99.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pcr.fd
+File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
+)
+Underfull \hbox (badness 1231) in paragraph at lines 299--302
+\OT1/ptm/m/n/10 The copy-right no-tice au-to-mat-i-cally ap-pears if you use
+ []
+
+
+Underfull \hbox (badness 3209) in paragraph at lines 350--351
+ \OT1/ptm/b/n/10 Sec-tion Head-ings. \OT1/ptm/m/n/10 Sec-tions should be ar-ran
+ged and
+ []
+
+
+Underfull \hbox (badness 1248) in paragraph at lines 353--354
+\OT1/ptm/m/n/10 ``Ac-knowl-edg-ments." This sec-tion in-cludes ac-knowl-edg-
+ []
+
+[5]
+Underfull \hbox (badness 2158) in paragraph at lines 356--357
+ \OT1/ptm/b/n/10 Ap-pen-dices. \OT1/ptm/m/n/10 Any ap-pen-dices fol-low the ac-
+knowl-edg-
+ []
+
+
+Underfull \hbox (badness 2035) in paragraph at lines 359--360
+ \OT1/ptm/b/n/10 Ref-er-ences \OT1/ptm/m/n/10 The ref-er-ences sec-tion should 
+be la-beled
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--368
+ \OT1/ptm/b/n/10 Low-Resolution Bitmaps. \OT1/ptm/m/n/10 You may not use low-
+ []
+
+
+Underfull \hbox (badness 5403) in paragraph at lines 367--368
+\OT1/ptm/m/n/10 resolution (such as 72 dpi) screen-dumps and GIF
+ []
+
+[6] [7]
+Underfull \hbox (badness 1028) in paragraph at lines 492--493
+\OT1/ptm/m/n/10 L[]T[]X is a dif-fi-cult pro-gram to mas-ter. If you've used
+ []
+
+
+Underfull \hbox (badness 1389) in paragraph at lines 492--493
+\OT1/ptm/m/n/10 that soft-ware, and this doc-u-ment didn't help or some
+ []
+
+
+Underfull \hbox (badness 1087) in paragraph at lines 492--493
+\OT1/ptm/m/n/10 2002/08/13) about ob-tain-ing cor-rect PS/PDF out-put on
+ []
+
+[8] (./formatting-instructions-latex.aux)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 779 strings out of 466968
+ 14322 string characters out of 5403487
+ 458368 words of memory out of 5000000
+ 30266 multiletter control sequences out of 15000+600000
+ 657778 words of font info for 91 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 42i,10n,51p,1003b,253s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb
+></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb><
+/usr/local/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/loc
+al/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive
+/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texm
+f-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on formatting-instructions-latex.pdf (8 pages, 108997 bytes).
+PDF statistics:
+ 62 PDF objects out of 1000 (max. 8388607)
+ 39 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 1 words of extra memory for PDF output out of 10000 (max. 10000000)
+
