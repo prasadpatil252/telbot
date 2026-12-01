@@ -79,6 +79,9 @@ on:
       xref:
         description: 'JSON: the documents whose labels this one reads (\Sref), each {job, file, prefix}'
         default: ""
+      halt:
+        description: Non-empty stops at the first error (latexmk -halt-on-error, without -f)
+        default: ""
 
 permissions:
   contents: write
@@ -95,6 +98,7 @@ env:
   CLEAN: ${{ inputs.clean }}
   DEBUG: ${{ inputs.debug }}
   XREF: ${{ inputs.xref }}
+  HALT: ${{ inputs.halt }}
   FULL_KEY: rrd-texlive-${{ inputs.image }}-v4
   OWN_PREFIX: rrd-texlive-${{ inputs.image }}-own-v1-
   # The most the repository's copy may hold, in MiB of files; see the rebuild.
@@ -327,13 +331,18 @@ jobs:
           # whole tree ended with the first attempt's failure). A retry drops
           # the record and forces the run (-g).
           # latexmk on <job>; traced into <trace> when that is not empty.
+          # On an error latexmk goes on through every pass (-f), as the page
+          # asks by default; with `halt`, TeX stops at the first error and
+          # latexmk after it (Overleaf's "Stop on first error"): the uis
+          # thesis template ran four passes past its missing fonts.
           run_latexmk() {
-            local job="$1" force="$2" trace="$3"
+            local job="$1" force="$2" trace="$3" on_error="-f"
+            [ -n "$HALT" ] && on_error="-halt-on-error"
             if [ -n "$trace" ]; then
               tex strace -f -qq --seccomp-bpf -e trace=open,openat,openat2,execve -o "$trace" \
-                latexmk "$LATEXMK_ENGINE" $force -f -interaction=nonstopmode -file-line-error -synctex=1 "$job.tex"
+                latexmk "$LATEXMK_ENGINE" $force "$on_error" -interaction=nonstopmode -file-line-error -synctex=1 "$job.tex"
             else
-              tex latexmk "$LATEXMK_ENGINE" $force -f -interaction=nonstopmode -file-line-error -synctex=1 "$job.tex"
+              tex latexmk "$LATEXMK_ENGINE" $force "$on_error" -interaction=nonstopmode -file-line-error -synctex=1 "$job.tex"
             fi
           }
 
@@ -365,10 +374,15 @@ jobs:
           }
 
           # A compile that failed on a file the last build left: from the sources alone.
+          # A font or file missing is not that file's doing, wherever TeX
+          # reports it: a thesis asking for Tahoma and Georgia (not in TeX
+          # Live) met them first in its .toc, and every build after an edit
+          # compiled twice, 37 s where 19 s was the whole compile.
           compile_carried() {
             compile_once
             if [ "$LATEXMK_CODE" != 0 ] && [ -s "$RUNNER_TEMP/carried.txt" ] &&
-               grep -Eq '\.(aux|toc|lof|lot|out|bbl|nav|snm|bcf|ind|gls|acr):[0-9]+:' latexmk.out; then
+               grep -E '\.(aux|toc|lof|lot|out|bbl|nav|snm|bcf|ind|gls|acr):[0-9]+:' latexmk.out |
+                 grep -Evq 'not loadable|cannot be found|not found'; then
               echo "a file the last build left broke this one; compiling from the sources alone"
               while IFS= read -r f; do rm -f "work/project/$f"; done < "$RUNNER_TEMP/carried.txt"
               : > "$RUNNER_TEMP/carried.txt"
